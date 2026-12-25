@@ -17,7 +17,8 @@ This repository has some segments of a project
 1. Code Management Solutions
    — Virtual Environment Setup:
 #### Option 1 — Using conda: Suitable for complex environments with "Python + non-Python dependencies" 
-**conda** is not just a Python package manager; it can also manage the Python interpreter, Python packages, and many non-Python dependencies, such as CUDA, compilers, system libraries, database drivers, and low-level scientific computing libraries. Therefore, for scenarios like data science, deep learning, AI engineering, and scientific computing, conda is safer and recommended as the first choice.
+**conda** is not just a Python package manager; it can also manage the Python interpreter, Python packages, and many non-Python dependencies, such as CUDA, compilers, system libraries, database drivers, and low-level scientific computing libraries. Therefore, for scenarios like data science, deep learning, AI engineering, and scientific computing, conda is safer and recommended as the first choice.  
+
    *Note: You can use pip inside a conda environment, but it is recommended to install low-level dependencies with conda first and then supplement Python packages with pip—avoiding arbitrary, repeated back-and-forth usage.*
 #### Option 2 — Using **uv**: A modern package manager suited for "pure Python projects" 
 **uv** is a modern Python package management tool that primarily manages Python ecosystem dependencies; unlike conda, it cannot manage general non-Python dependencies such as CUDA, system-level database drivers, or compilers. 

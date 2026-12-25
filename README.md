@@ -31,6 +31,8 @@ If a project is mainly standard Python development, **uv can usually be consider
 -General AI agent applications 
 #### Option 3 — Using **venv**: 
 Python's built-in lightweight virtual environment tool. **venv** is Python's official built-in virtual environment tool and requires no extra installation. 
-Its key characteristics are simplicity and lightness: 
-/code python -m venv .venv 
+Its key characteristics are simplicity and lightness:
+
+/code python -m venv .venv  
+
 Note: venv does not install new Python interpreters; it can only create a virtual environment based on an already installed Python interpreter. Likewise, it does not manage non-Python dependencies such as CUDA or system libraries. 
